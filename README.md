@@ -89,6 +89,7 @@ CF VPS Monitor 是一个轻量 VPS 探针面板，使用 Cloudflare Workers 承�
 ```powershell
 npm ci
 npm run build
+continue-on-error: true
 npx wrangler login
 $env:SUPABASE_URL="https://xxxx.supabase.co"
 npx wrangler secret put SUPABASE_SECRET_KEY
